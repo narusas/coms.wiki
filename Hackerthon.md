@@ -4,15 +4,17 @@ COM's Hackerton Page
 
 ## 주제
 **김선중**  
-게임화를 적용한 Single Page Web 커뮤니티 개발  
+ 게임화를 적용한 Single Page Web 커뮤니티 개발  
+  
 **윤성민**     
 
 ## 내용
 **김선중**  
-1. 커뮤니티 게시판 프로토타입 개발. Angular Directive를 활용한 UI 모듈화
+ 1. 커뮤니티 게시판 프로토타입 개발. Angular Directive를 활용한 UI 모듈화
+  
 **윤성민**  
 
 ## 회고
 **김선중**  
-1. 개발 관점에서 Module, View Change, AJAX, Style(CSS) 개발 프로토타입 완성.  
+ 1. 개발 관점에서 Module, View Change, AJAX, Style(CSS) 개발 프로토타입 완성.  
    차주 Build 개선 및 코드 리펙토링을 통해 협업할 수 있는 구조로 가져갈 생각
