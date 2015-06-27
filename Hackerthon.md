@@ -4,13 +4,14 @@ COM's Hackerton Page
 
 ## 주제
 **김선중** : Gamification을 적용한 Single Page Web 커뮤니티 개발  
-**윤성민**     
+**윤성민** : Python for Data Analysis 학습
 
 ## 내용
 **김선중**  
  1. 커뮤니티 게시판 프로토타입 개발. Angular Directive를 활용한 UI 모듈화
   
 **윤성민**  
+ 1. 6장 데이터로딩, 저장, 파일 형식 관련 학습, 7장 데이터 보정, 변형, 병합 관련 학습
 
 ## 회고
 **김선중**  
