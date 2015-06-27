@@ -3,9 +3,7 @@ COM's Hackerton Page
 참석자 : 윤성민, 김선중  
 
 ## 주제
-**김선중**  
-  게임화를 적용한 Single Page Web 커뮤니티 개발  
-  
+**김선중** : 게임화를 적용한 Single Page Web 커뮤니티 개발  
 **윤성민**     
 
 ## 내용
