@@ -16,4 +16,5 @@ COM's Hackerton Page
 
 ## 회고
 **김선중**  
- 1. Angular 기반의 Module, MVC, Data Binding, View Change, AJAX, Style(CSS) 등의 개발 프로토타입 완성. 차주 Build 개선 및 코드 리펙토링을 통해 협업할 수 있는 구조로 가져갈 생각
+ 1. Angular 기반의 Module, MVC, Data Binding, View Change, AJAX, Style(CSS) 등의 개발 프로토타입 완성. 차주 Build 개선 및 코드 리펙토링을 통해 협업할 수 있는 구조로 가져갈 생각  
+ 2. 애자일 기반의 일정 및 이터레이션 관리를 하고 싶다.
