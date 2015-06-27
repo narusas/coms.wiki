@@ -18,3 +18,7 @@ COM's Hackerton Page
  1. Angular 기반의 Module, MVC, Data Binding, View Change, AJAX, Style(CSS) 등의 개발 프로토타입 완성. 차주 Build 개선 및 코드 리펙토링을 통해 협업할 수 있는 구조로 가져갈 생각  
  2. Node Server 에 활용한 DataBase 및 Persistence Layer 모듈이 필요함  
  2. 애자일 기반의 일정 및 이터레이션 관리를 하고 싶다.
+
+** 윤성민 **
+ 1. IPython notebook 환경에서 pandas library를 이용한 데이터 load, save, transform, cleansing, etc.. 다루는 것을 학습함. 
+ 2. 빨리 다 때고 실제 데이터를 가지고 분석을 해야겠음.
