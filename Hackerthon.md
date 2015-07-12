@@ -28,9 +28,9 @@ COM's Hackerton Page
 
 ## 주제
 **김선중** : Gamification을 적용한 Single Page Web 커뮤니티 개발  
-**윤성민** : Python for Data Analysis 학습
-**안지성** : 라즈베리 파이를 이용한 FM 리시버 
-**이은묵** : 웹 개발을 위한 환경 세팅
+**윤성민** : Python for Data Analysis 학습  
+**안지성** : 라즈베리 파이를 이용한 FM 리시버  
+**이은묵** : 웹 개발을 위한 환경 세팅  
 **박상기** : 회사 프로젝트의 Restful API Refactoring
 
 ## 내용
